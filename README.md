@@ -85,3 +85,11 @@ For questions regarding the dataset or associated resources, please contact:
 - **Fahimeh Hafezi:** fhafezi@shahroodut.ac.ir
 - **Marziea Rahimi:** Marziea.rahimi@shahroodut.ac.ir
 - **Zahra Rahimi:** za.rah@atu.ac.ir
+
+## Code Availability
+
+The source code and implementation of CLiRSum are currently maintained in a private GitHub repository. The code is available upon reasonable request.
+
+**GitHub Repository:** [CLiRSum – Scientific Document Summarization](https://github.com/f-hafezi/CLiRSum-Scientific-Document-Summarization)
+
+The repository will be made publicly accessible following the publication of the associated research paper. For access requests, please contact the corresponding author.
