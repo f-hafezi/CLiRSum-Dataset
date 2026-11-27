@@ -1,4 +1,4 @@
-# CLiRSum-Dataset
+# CLiRSum
 # CLiRSum: Exploiting Cross-Level Information Relationships for Multi-Task Scientific Document Summarization
 
 **Authors:** Fahimeh Hafezi¹, Marziea Rahimi¹*, and Zahra Rahimi²
